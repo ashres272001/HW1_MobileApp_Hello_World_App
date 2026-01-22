@@ -1,16 +1,34 @@
-# hello_world_app
+# HW1 – Mobile App Hello World (Flutter)
 
-A new Flutter project.
+## Overview
+This project is my first mobile application created using **Flutter** and the **Dart** programming language.  
+The purpose of this app is to understand the basic structure of a Flutter project and learn how to run a mobile app using an Android emulator.
 
-## Getting Started
+The application displays a simple **"Hello World"** message in the center of the screen.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Tools & Technologies Used
+- Flutter
+- Dart
+- Visual Studio Code
+- Android Studio (for Android Emulator)
+- Git & GitHub
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Goal
+The goal of this project was to:
+- Create a basic Flutter application
+- Understand the role of `main.dart`
+- Learn how Flutter widgets work
+- Run the app on an Android emulator
+- Upload the project to GitHub
+
+---
+
+## How to Run the App
+Make sure Flutter is installed and an Android emulator is running.
+
+```bash
+flutter run
